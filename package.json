@@ -1,0 +1,17 @@
+{
+  "name": "my-node-project",
+  "version": "1.0.0",
+  "description": "Проект Node.js с настроенным package.json",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "author": "Анна Смирнова",           ← Замените на своё имя
+  "license": "ISC",
+  "keywords": ["nodejs", "npm", "package.json"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/annasmirnova/my-project.git"   ← Замените URL
+  }
+}
